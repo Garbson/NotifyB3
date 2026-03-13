@@ -1,0 +1,20 @@
+{
+  "tickers": [
+    "PETR4",
+    "VALE3",
+    "ITUB4",
+    "BBDC4",
+    "BBAS3",
+    "ABEV3",
+    "B3SA3",
+    "WEGE3",
+    "MGLU3",
+    "PRIO3",
+    "ITSA4",
+    "CSNA3",
+    "GGBR4",
+    "LREN3",
+    "RADL3"
+  ],
+  "check_interval_minutes": 15
+}
